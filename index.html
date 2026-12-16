@@ -372,6 +372,7 @@ textarea{min-height:96px}
 @media (max-width:1100px){ .withside{grid-template-columns:1fr} .withside .side{position:static} }
 .linkcall{grid-column:1/-1;background:var(--accent-soft);color:var(--accent-soft-ink);border-left:5px solid var(--accent);border-radius:12px;padding:12px 16px;font-size:15px}
 .aboutpage{max-width:70ch;display:grid;gap:14px} .aboutpage h1{margin-bottom:4px} .aboutpage h2{font-size:24px;margin:22px 0 0} .aboutpage p{margin:0;line-height:1.6} .aboutpage .lead{font-size:20px;line-height:1.5}
+.aboutvideo{display:block;width:100%;aspect-ratio:16/9;background:#000;border-radius:8px}
 .aboutsteps{margin:0;padding-left:22px;display:grid;gap:12px} .aboutsteps li::marker{font-weight:700;color:var(--accent)} .aboutsteps p{color:var(--muted);margin-top:2px}
 .trybox{margin-top:18px;background:var(--surface);border:1.5px solid var(--line);border-radius:18px;padding:20px 22px;display:grid;gap:12px}
 .autobox.slim{display:block;padding:10px 16px;font-size:14.5px;font-weight:500}
@@ -1703,6 +1704,7 @@ function viewAbout(){
     <h1>About the FIN Open Source Procurement Toolkit</h1>
     <p class="lead">A research team already uses JupyterHub. They need someone to host it, keep it running and train new users. Another team wants to pay a workshop to build an instrument from open designs. Both have found a tool that fits their research. The next question is how their institution can support it.</p>
     <p>The FIN Open Source Procurement Toolkit helps researchers make that request and gives institutional staff a clear way to review it. It brings together what the team needs, what the institution would pay for, and what staff need to check before making a decision.</p>
+    <video class="aboutvideo" src="assets/fin-procurement-pilot-intro.mp4" poster="assets/fin-procurement-pilot-intro-poster.jpg" controls playsinline preload="metadata" aria-label="A short video introduction to the FIN Open Source Procurement Toolkit"></video>
 
     <h2>How it works</h2>
     <ol class="aboutsteps">
